@@ -4429,10 +4429,10 @@ rimraf@5.0.10:
   dependencies:
     glob "^10.3.7"
 
-round-to@^5.0.0:
-  version "5.0.0"
-  resolved "https://registry.yarnpkg.com/round-to/-/round-to-5.0.0.tgz#a66292701a93b194f630a0d57f04c08821b6eeed"
-  integrity sha512-i4+Ntwmo5kY7UWWFSDEVN3RjT2PX1FqkZ9iCcAO3sKML3Ady9NgsjM/HLdYKUAnrxK4IlSvXzpBMDvMHZQALRQ==
+round-to@^8.0.0:
+  version "8.0.1"
+  resolved "https://registry.yarnpkg.com/round-to/-/round-to-8.0.1.tgz#5c4209fd8c5433c71ddba96c323a901953953694"
+  integrity sha512-SDdCqwjXzZ8J8h9YmXHFnCQIcULFwCDaU79jYfydivOtyQPoczCbtjiH/opscBJHez+x8AdQhnJJna0PBnCFqw==
 
 safe-buffer@~5.1.0, safe-buffer@~5.1.1:
   version "5.1.2"
